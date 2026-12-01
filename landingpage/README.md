@@ -7,7 +7,7 @@ Esta pasta contém a landing page estática da extensão, pronta para o GitHub P
 1. Envie o conteúdo do repositório para o GitHub.
 2. No repositório, abra **Settings → Pages**.
 3. Em **Build and deployment**, selecione **Deploy from a branch**.
-4. Escolha a branch principal e a pasta **/landingpage**.
+4. Escolha a branch principal e a pasta raiz (**/**).
 5. Salve. O GitHub Pages publicará o index.html e os arquivos locais desta pasta.
 
 O site não usa servidor, etapa de compilação ou dependências de JavaScript. Ele pode ser aberto localmente ou servido por qualquer hospedagem estática.

@@ -2,3 +2,4 @@
 !/landingpage/
 !/landingpage/**
 !/.gitignore
+!/index.html
