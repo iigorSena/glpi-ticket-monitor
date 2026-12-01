@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#071b32">
+    <meta name="description" content="Acompanhe chamados do GLPI nas páginas abertas do navegador e receba alertas locais conforme seus filtros.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="GLPI Ticket Monitor">
+    <meta property="og:description" content="Chamados importantes no seu radar, com alertas nativos no navegador.">
+    <title>GLPI Ticket Monitor — chamados no seu radar</title>
+    <link rel="icon" href="assets/icone-128.png" type="image/png">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="#inicio" aria-label="GLPI Ticket Monitor, início">
+          <img src="assets/icone-128.png" alt="" width="36" height="36">
+          <span>GLPI <strong>Ticket Monitor</strong></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="menu-toggle-label">Menu</span>
+          <span class="menu-toggle-icon" aria-hidden="true"><i></i><i></i></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
+          <a href="#como-funciona">Como funciona</a>
+          <a href="#recursos">Recursos</a>
+          <a href="#privacidade">Privacidade</a>
+          <a class="nav-cta" href="#instalar">Instalar</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <section class="hero" id="inicio">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="container hero-layout">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-mark"></span> Extensão para seu navegador <span class="eyebrow-version">v2.2.0</span></p>
+            <h1>Chamados importantes.<br><span>No seu radar.</span></h1>
+            <p class="hero-lede">Acompanhe as listas do GLPI que você já mantém abertas. Quando um chamado corresponder aos seus filtros, o navegador avisa.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="https://chromewebstore.google.com/detail/glpi-ticket-monitor/ggljkbjhbeehgkkgllpefhmbegbofmdg?hl=pt-BR" target="_blank" rel="noopener noreferrer">Instalar no Chrome</a>
+              <a class="button button-quiet" href="#como-funciona">Conhecer a extensão</a>
+            </div>
+            <div class="browser-compat" aria-label="Navegadores compatíveis">
+              <span>Chrome</span><span>Edge</span><span>Brave</span><span>Firefox 140+</span>
+            </div>
+          </div>
+
+          <div class="hero-visual" data-reveal>
+            <div class="visual-orbit visual-orbit-one"></div>
+            <div class="visual-orbit visual-orbit-two"></div>
+            <div class="visual-caption"><span class="live-dot"></span> Captura real da versão 2.2.0</div>
+            <figure class="product-shot">
+              <img src="assets/configuracao-640x400.jpg" alt="Captura da configuração do GLPI Ticket Monitor: filtros por URL, técnico e status, intervalo entre alertas e campainha opcional." width="640" height="400">
+            </figure>
+            <div class="notification-card" aria-label="Exemplo ilustrativo de uma notificação da extensão">
+              <span class="notification-icon"><img src="assets/icone-128.png" alt="" width="34" height="34"></span>
+              <span class="notification-copy">
+                <span class="notification-label">GLPI TICKET MONITOR · EXEMPLO</span>
+                <strong>Chamado encontrado</strong>
+                <span>Toque para abrir no GLPI</span>
+              </span>
+              <span class="notification-pulse" aria-hidden="true"></span>
+            </div>
+            <p class="visual-note">Notificação ilustrativa. O conteúdo real vem da listagem aberta no seu navegador.</p>
+          </div>
+        </div>
+        <div class="hero-bottom container">
+          <span>Feito para equipes que trabalham com GLPI</span>
+          <span class="hero-bottom-line"></span>
+          <a href="#instalar">Pacotes para Chrome e Firefox</a>
+        </div>
+      </section>
+
+      <section class="intro section-pad" id="como-funciona">
+        <div class="container">
+          <div class="section-heading" data-reveal>
+            <p class="eyebrow eyebrow-dark">Um acompanhamento simples</p>
+            <h2>Do GLPI aberto<br>ao alerta certo.</h2>
+            <p>O Ticket Monitor observa o que já está carregado no navegador, encontra os chamados que correspondem às suas preferências e entrega a notificação no momento certo.</p>
+          </div>
+          <div class="steps">
+            <article class="step-card" data-reveal>
+              <span class="step-index">01</span>
+              <div class="step-icon step-icon-window" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
+              <h3>Mantenha sua lista aberta</h3>
+              <p>A extensão acompanha a tabela de chamados exibida na página do GLPI que você está usando.</p>
+            </article>
+            <article class="step-card" data-reveal>
+              <span class="step-index">02</span>
+              <div class="step-icon step-icon-filter" aria-hidden="true"><i></i><i></i><i></i></div>
+              <h3>Escolha o que importa</h3>
+              <p>Defina o técnico, o status e o endereço da instalação para ajustar o monitoramento à sua rotina.</p>
+            </article>
+            <article class="step-card" data-reveal>
+              <span class="step-index">03</span>
+              <div class="step-icon step-icon-bell" aria-hidden="true"><i></i><b></b></div>
+              <h3>Receba e abra o chamado</h3>
+              <p>O navegador exibe um alerta nativo. Clique nele para ir direto ao chamado correspondente.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="features section-pad" id="recursos">
+        <div class="container">
+          <div class="features-heading" data-reveal>
+            <div>
+              <p class="eyebrow eyebrow-dark">Menos interrupção, mais contexto</p>
+              <h2>A fila continua.<br>Você continua também.</h2>
+            </div>
+            <p>Os avisos ficam organizados em uma fila única, para você acompanhar o que chegou sem abrir notificações em paralelo.</p>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card feature-card-large" data-reveal>
+              <span class="feature-symbol symbol-stack" aria-hidden="true"><i></i><i></i><i></i></span>
+              <p class="feature-kicker">Notificações organizadas</p>
+              <h3>Uma fila para acompanhar os chamados.</h3>
+              <p>Chamados novos entram no final da fila ativa. Repetidos são ignorados enquanto a fila estiver em andamento.</p>
+              <div class="queue-demo" aria-label="Ilustração de uma fila de notificações">
+                <span class="queue-line queue-line-active"><i></i><b></b><em></em></span>
+                <span class="queue-line"><i></i><b></b><em></em></span>
+                <span class="queue-line"><i></i><b></b><em></em></span>
+              </div>
+            </article>
+            <article class="feature-card" data-reveal>
+              <span class="feature-symbol symbol-tune" aria-hidden="true"><i></i><i></i><i></i></span>
+              <p class="feature-kicker">No seu ritmo</p>
+              <h3>Ajuste o intervalo entre alertas.</h3>
+              <p>Defina quantos segundos devem passar antes de um chamado poder gerar outro alerta.</p>
+            </article>
+            <article class="feature-card" data-reveal>
+              <span class="feature-symbol symbol-sound" aria-hidden="true"><i></i><b></b></span>
+              <p class="feature-kicker">Do seu jeito</p>
+              <h3>Ative a campainha se quiser.</h3>
+              <p>Escolha entre três toques ou deixe o som desligado. Você controla a intensidade dos avisos.</p>
+            </article>
+            <article class="feature-card feature-card-wide" data-reveal>
+              <span class="feature-symbol symbol-ticket" aria-hidden="true"><i></i><b></b><em></em></span>
+              <p class="feature-kicker">Mais contexto</p>
+              <h3>O alerta leva você ao chamado.</h3>
+              <p>Veja número, status, requerente e progresso quando essas informações estiverem disponíveis na lista do GLPI. Um clique abre o chamado no navegador.</p>
+              <span class="feature-tag">Chrome · Edge · Brave · Firefox</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="privacy section-pad" id="privacidade">
+        <div class="container privacy-layout">
+          <div class="privacy-mark" data-reveal aria-hidden="true">
+            <div class="privacy-ring privacy-ring-outer"></div>
+            <div class="privacy-ring privacy-ring-inner"></div>
+            <div class="privacy-core"><span></span><i></i></div>
+            <p>NO NAVEGADOR</p>
+          </div>
+          <div class="privacy-copy" data-reveal>
+            <p class="eyebrow">Seus chamados continuam no seu ambiente</p>
+            <h2>O processamento<br>fica no navegador.</h2>
+            <p>A extensão lê os dados exibidos na página para encontrar chamados conforme os filtros configurados. Ela não envia chamados ou diagnósticos a servidores do desenvolvedor e não altera registros no GLPI.</p>
+            <div class="privacy-points">
+              <span><i></i> Sem telemetria ou publicidade</span>
+              <span><i></i> Preferências guardadas pelo navegador</span>
+              <span><i></i> Sem serviço externo de processamento</span>
+            </div>
+            <a class="text-link" href="#perguntas">Leia as perguntas frequentes</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="install section-pad" id="instalar">
+        <div class="container">
+          <div class="install-heading" data-reveal>
+            <p class="eyebrow eyebrow-dark">Instalação oficial</p>
+            <h2>Escolha sua loja.</h2>
+            <p>Instale o GLPI Ticket Monitor pela loja oficial do seu navegador. Os links abrem em uma nova aba.</p>
+          </div>
+          <div class="install-grid">
+            <article class="install-card" data-reveal>
+              <div class="install-card-top">
+                <span class="browser-badge browser-badge-chrome" aria-hidden="true">C</span>
+                <div><h3>Chrome Web Store</h3><p>Loja oficial para navegadores Chromium.</p></div>
+              </div>
+              <p class="store-description">Veja a página do GLPI Ticket Monitor e instale a extensão pela Chrome Web Store.</p>
+              <a class="button button-dark" href="https://chromewebstore.google.com/detail/glpi-ticket-monitor/ggljkbjhbeehgkkgllpefhmbegbofmdg?hl=pt-BR" target="_blank" rel="noopener noreferrer">Abrir na Chrome Web Store</a>
+            </article>
+            <article class="install-card install-card-firefox" data-reveal>
+              <div class="install-card-top">
+                <span class="browser-badge browser-badge-firefox" aria-hidden="true">F</span>
+                <div><h3>Firefox Add-ons</h3><p>Firefox 140 ou superior.</p></div>
+              </div>
+              <p class="store-description">Acesse a página oficial do complemento no catálogo do Firefox.</p>
+              <a class="button button-dark" href="https://addons.mozilla.org/pt-BR/firefox/addon/glpi-ticket-monitor/" target="_blank" rel="noopener noreferrer">Abrir no Firefox Add-ons</a>
+            </article>
+          </div>
+          <p class="install-note"><span aria-hidden="true">i</span> A instalação e as permissões são gerenciadas pela loja oficial de cada navegador.</p>
+        </div>
+      </section>
+
+      <section class="faq section-pad" id="perguntas">
+        <div class="container faq-layout">
+          <div data-reveal>
+            <p class="eyebrow eyebrow-dark">Dúvidas rápidas</p>
+            <h2>Antes de instalar.</h2>
+          </div>
+          <div class="faq-list" data-reveal>
+            <details>
+              <summary>Preciso manter o GLPI aberto?</summary>
+              <p>Sim. A extensão acompanha o conteúdo da listagem já aberta no navegador; ela não consulta o GLPI em um servidor separado.</p>
+            </details>
+            <details>
+              <summary>Quais chamados geram alerta?</summary>
+              <p>Os que correspondem ao técnico e ao status configurados. O endereço do GLPI também pode ser preenchido para limitar em quais páginas a extensão atua.</p>
+            </details>
+            <details>
+              <summary>Os dados dos chamados saem do navegador?</summary>
+              <p>A extensão processa os dados localmente e não os envia a servidores do desenvolvedor. O navegador e o sistema operacional recebem o conteúdo necessário para mostrar as notificações.</p>
+            </details>
+            <details>
+              <summary>A extensão altera chamados no GLPI?</summary>
+              <p>Não. Ela lê a tabela exibida para identificar chamados e apresentar alertas; não edita registros.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <a class="brand footer-brand" href="#inicio">
+          <img src="assets/icone-128.png" alt="" width="34" height="34">
+          <span>GLPI <strong>Ticket Monitor</strong></span>
+        </a>
+        <p>Um jeito mais atento de acompanhar o suporte.</p>
+        <a class="footer-contact" href="mailto:suporte.up7digital@gmail.com">Suporte e contato: suporte.up7digital@gmail.com</a>
+      </div>
+      <div class="container footer-meta">
+        <span>Versão 2.2.0</span>
+        <span>Feito para funcionar no seu navegador.</span>
+      </div>
+    </footer>
+  </body>
+</html>
